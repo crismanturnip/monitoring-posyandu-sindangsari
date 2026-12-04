@@ -946,12 +946,12 @@ export default async function ElderlyPeoplePage({ searchParams }: Props) {
                 ) : (
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                     <div className="lansia-avatar-badge">
-                      {((profile.full_name || 'Crisman Turnip').split(' ').map((p) => p[0]).slice(0, 2).join('').toUpperCase()) || 'CT'}
+                      {(profile.full_name.split(' ').map((p) => p[0]).slice(0, 2).join('').toUpperCase()) || 'B'}
                     </div>
                     <div>
                       <div style={{ fontSize: 11, color: '#64748b' }}>Petugas Pencatat</div>
                       <div style={{ fontSize: 13, fontWeight: 700, color: '#0f2f2b' }}>
-                        Bidan Desa: {profile.full_name || 'Crisman Turnip'}
+                        Bidan Desa: {profile.full_name}
                       </div>
                     </div>
                   </div>
