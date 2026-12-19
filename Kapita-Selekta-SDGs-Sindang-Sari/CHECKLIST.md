@@ -6,22 +6,24 @@ Status ini mencatat keberadaan berkas/tautan dan hal yang masih harus dilakukan.
 
 - [x] Laporan akhir PDF tersedia di `01_Laporan_Akhir/K03_SindangSari_Laporan_Akhir.pdf`.
 - [ ] Periksa laporan akhir: dapat dibuka, sesuai template resmi, dan seluruh bagian yang diwajibkan sudah lengkap.
-- [x] User Guide PDF tersedia di `02_Produk_dan_User_Guide/K03_SindangSari_User_Guide.pdf`.
+- [x] Artikel ilmiah PDF tersedia di `02_Artikel_Ilmiah/K03_SindangSari_Artikel_Ilmiah_Jurnal.pdf`.
+- [ ] Buka dan periksa artikel ilmiah; pastikan file merupakan versi yang benar dan formatnya sesuai arahan pengumpulan.
+- [x] User Guide PDF tersedia di `03_Produk_dan_User_Guide/K03_SindangSari_User_Guide.pdf`.
 - [ ] Ikuti panduan dari awal sampai akhir dan pastikan instruksi sesuai dengan produk.
-- [x] BAST PDF tersedia di `03_BAST/K03_SindangSari_BAST.pdf`.
+- [x] BAST PDF tersedia di `04_BAST/K03_SindangSari_BAST.pdf`.
 - [ ] Periksa secara visual bahwa BAST ditandatangani mitra serta memuat rencana hosting dan penanggung jawab dari pihak mitra.
-- [x] Izin mitra tersedia di `04_Izin_dan_Etika/K03_SindangSari_Izin_Mitra.pdf`.
-- [x] Izin publikasi tersedia di `04_Izin_dan_Etika/K03_SindangSari_Izin_Publikasi.pdf`.
-- [x] Pernyataan orisinalitas/pengungkapan AI tersedia di `04_Izin_dan_Etika/K03_SindangSari_Orisinalitas_Pengungkapan_AI.pdf`.
+- [x] Izin mitra tersedia di `05_Izin_dan_Etika/K03_SindangSari_Izin_Mitra.pdf`.
+- [x] Izin publikasi tersedia di `05_Izin_dan_Etika/K03_SindangSari_Izin_Publikasi.pdf`.
+- [x] Pernyataan orisinalitas/pengungkapan AI tersedia di `05_Izin_dan_Etika/K03_SindangSari_Orisinalitas_Pengungkapan_AI.pdf`.
 - [ ] Periksa isi, kelengkapan, tanda tangan yang diperlukan, dan cakupan izin sebelum dokumen atau materi terkait dipublikasikan.
-- [x] Presentasi akhir PDF tersedia di `05_Presentasi_Akhir/K03_SindangSari_Presentasi_Akhir.pdf`.
+- [x] Presentasi akhir PDF tersedia di `06_Presentasi_Akhir/K03_SindangSari_Presentasi_Akhir.pdf`.
 - [ ] Pastikan PDF presentasi dapat dibuka dan merupakan versi final.
-- [x] File tautan luaran tersedia di `06_Tautan_Luaran/K03_SindangSari_Tautan_Luaran.md`.
+- [x] File tautan luaran tersedia di `07_Tautan_Luaran/K03_SindangSari_Tautan_Luaran.md`.
 - [x] Tautan website, repository produk, Google Drive, artikel media massa Kompasiana, dan video dokumentasi kelompok sudah dicatat.
 - [ ] Tambahkan tautan video demonstrasi produk jika memang ada/diwajibkan. Video dokumentasi kelompok yang tercatat jangan dianggap video demo tanpa konfirmasi.
 - [ ] Uji akses website, repository, Google Drive, artikel, dan video dari browser; pastikan berkas yang harus publik dapat diakses.
-- [ ] Konfirmasi bahwa folder artikel ilmiah tidak diperlukan jika ada arahan lain dari pengampu. Berdasarkan pengumuman yang diberikan, artikel ilmiah/bukti submit/LoA bersifat opsional jika tersedia.
-- [x] Nama berkas yang ada menggunakan pola `K03_SindangSari_[Nama_Berkas]`.
+- [x] Artikel ilmiah tersedia; menurut pengumuman yang diberikan, artikel ilmiah/bukti submit/LoA bersifat opsional jika tersedia.
+- [x] Nama berkas yang ditambahkan menggunakan pola `K03_SindangSari_[Nama_Berkas]`.
 
 ## Logbook individu — lima anggota
 
@@ -41,4 +43,4 @@ Status ini mencatat keberadaan berkas/tautan dan hal yang masih harus dilakukan.
 
 ## Catatan
 
-Checklist ini tidak dapat memastikan isi dokumen scan, validitas tanda tangan, durasi/konten video, atau keberhasilan submit resmi hanya dari keberadaan file dan tautan. Verifikasi hal-hal tersebut secara langsung sebelum pengumpulan.
+Checklist ini tidak dapat memastikan isi dokumen scan, validitas tanda tangan, isi/format artikel, durasi/konten video, atau keberhasilan submit resmi hanya dari keberadaan file dan tautan. Verifikasi hal-hal tersebut secara langsung sebelum pengumpulan.
