@@ -8,11 +8,14 @@
 - [x] README dan checklist ini sudah dibuat.
 - [ ] Lengkapi kelas, kecamatan, kabupaten, judul resmi bila berbeda, nama ketua, dan nama seluruh anggota di `README.md`.
 - [ ] Masukkan laporan akhir sesuai template resmi ke `01_Laporan_Akhir/`.
-- [ ] Tambahkan tautan produk/repository dan uji langkah-langkah di User Guide.
+- [x] Catat tautan website dan repository produk di `06_Tautan_Luaran/`.
+- [ ] Uji langkah-langkah User Guide dan pastikan website/repository dapat diakses.
 - [ ] Pastikan BAST ditandatangani mitra serta mencantumkan rencana hosting dan penanggung jawab mitra.
 - [ ] Masukkan izin mitra, izin publikasi data/foto, pernyataan orisinalitas, dan pengungkapan penggunaan AI ke `04_Izin_dan_Etika/`.
 - [ ] Masukkan slide presentasi akhir ke `05_Presentasi_Akhir/`.
-- [ ] Lengkapi `06_Tautan_Luaran/` dengan tautan publik produk, video demonstrasi, artikel media massa, dan luaran lain yang tersedia.
+- [x] Catat tautan website, repository, dan artikel media massa di `06_Tautan_Luaran/`.
+- [x] Catat tautan langsung artikel media massa Kompasiana.
+- [ ] Tambahkan video demonstrasi produk kelompok; logbook individu tidak menggantikannya.
 - [ ] Konfirmasi kepada pengampu bahwa artikel ilmiah memang tidak wajib untuk kelompok ini.
 - [ ] Periksa konsistensi nama berkas dengan pola `K03_SindangSari_[Nama_Berkas]`.
 - [ ] Pastikan materi yang dimuat di repository publik sudah mendapat izin. Samarkan data pribadi dan tanda tangan yang tidak boleh dipublikasikan; jangan unggah kata sandi atau kunci API.
